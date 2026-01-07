@@ -3,7 +3,6 @@ import re
 import pytest
 from playwright.sync_api import Page, expect
 
-
 CATALOG_URL = "https://mart.akatosphere.com/en/catalog/"
 MIN_CARDS = 6
 

@@ -133,3 +133,10 @@ Severity: Minor
 
 ✅ Все автоматизированные smoke-тесты проходят
 📌 Проект готов к расширению (page objects, regression, CI)
+## Code style
+
+Проект использует Ruff для проверки стиля и импортов.
+
+Проверка:
+```bash
+ruff check .
